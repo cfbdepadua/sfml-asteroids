@@ -28,13 +28,5 @@ A personal learning project built using SFML to explore 2D game development in C
 
 ![Gameplay](screenshots/gameplay.gif)
 
-### Start Screen
-
-![Start Screen](screenshots/start.png)
-
-### Game-over Screen
-
-![Game-over Screen](screenshots/game-over.png)
-
 ## Author
 Carl Francis B. De Padua
